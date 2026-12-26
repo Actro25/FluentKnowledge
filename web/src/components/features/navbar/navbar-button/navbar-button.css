@@ -1,0 +1,17 @@
+.navbar-button {
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    height: fit-content;
+    gap: 5px;
+    align-items: center;
+    justify-items: center;
+}
+
+.active-text {
+    color: var(--navbar-selected-button);
+}
+
+.not-active-text {
+    color: var(--navbar-not-selected-button);
+}

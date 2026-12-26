@@ -1,3 +1,6 @@
+@import url('https://googleapis.com');
+
+
 #root {
     display: flex;
     height: 100vh;
@@ -5,7 +8,31 @@
     padding: 0.5rem;
     box-sizing: border-box;
 }
+
+:root {
+    --body-background: #242326;
+
+    --navbar-background: #201E1F;
+    --navbar-not-selected-button: #BDB8BE;
+    --navbar-selected-button: #7478FF;
+}
+
+.font-semibold {
+    font-weight: 600;
+}
+
+.font-bold {
+    font-weight: 700;
+}
+
+.font-extrabold {
+    font-weight: 800;
+}
+
 body {
     margin: 0;
     padding: 0;
+    background-color: var(--body-background);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
+
