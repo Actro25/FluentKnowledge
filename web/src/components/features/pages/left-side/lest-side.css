@@ -1,0 +1,13 @@
+.left-side-div {
+    box-sizing: border-box;
+    background: var(--main-div-background);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    width: 25%;
+    height: 100%;
+
+    padding: 20px 20px;
+    border-radius: 25px;
+}

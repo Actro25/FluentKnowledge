@@ -1,0 +1,20 @@
+.content-type-filters {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 10px;
+    width: max-content;
+    padding-bottom: 6px;
+}
+
+.materials-scroll {
+    --os-size: 8px;
+    --os-padding-perpendicular: 2px;
+    --os-padding-axis: 4px;
+    --os-track-border-radius: 999px;
+    --os-handle-border-radius: 999px;
+}
+
+.materials-scroll .content-type-filters {
+    padding-bottom: 14px;
+}

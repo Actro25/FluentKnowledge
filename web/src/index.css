@@ -15,6 +15,17 @@
     --navbar-background: #201E1F;
     --navbar-not-selected-button: #BDB8BE;
     --navbar-selected-button: #7478FF;
+
+    --main-div-background: #302E33;
+    --secondary-div-background: #4D4B53;
+    --accent-div-background: #3E3B43;
+
+    --accent-button: var(--navbar-selected-button);
+
+    --active-button: var(--text-primary);
+    --not-active-button: var(--accent-div-background);
+
+    --not-active-button-border: #504D54;
 }
 
 .font-semibold {
@@ -32,6 +43,8 @@
 body {
     margin: 0;
     padding: 0;
+    height: 100vh;
+    width: 100vw;
     background-color: var(--body-background);
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }

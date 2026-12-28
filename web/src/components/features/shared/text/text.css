@@ -1,0 +1,23 @@
+.ui-text {
+    line-height: 1.4;
+}
+
+.text--xs { font-size: 0.75rem; }
+.text--sm { font-size: 0.875rem; }
+.text--md { font-size: 1rem; }
+.text--lg { font-size: 1.125rem; }
+.text--xl { font-size: 1.5rem; }
+
+.text--regular { font-weight: 400; }
+.text--medium { font-weight: 500; }
+.text--semibold { font-weight: 600; }
+.text--bold { font-weight: 700; }
+
+:root {
+    --text-primary: #f4f4f6;
+    --text-secondary: #b4b6c2;
+    --text-muted: #858899;
+    --text-subtle: #66697a;
+    --text-inverse: #0f1015;
+    --text-accent: #8b9cff;
+}

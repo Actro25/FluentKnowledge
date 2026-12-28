@@ -6,6 +6,8 @@
     gap: 5px;
     align-items: center;
     justify-items: center;
+    border: none;
+    background: none;
 }
 
 .active-text {

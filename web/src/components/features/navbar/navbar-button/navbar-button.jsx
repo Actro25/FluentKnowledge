@@ -8,10 +8,10 @@ export function NavbarButton(props) {
         children
     } = props;
     return (
-        <div className={`navbar-button ${(isActive) ? "active-text" : "not-active-text"}`} onClick={onClick}>
+        <button className={`navbar-button ${(isActive) ? "active-text" : "not-active-text"}`} onClick={onClick}>
             {svgIcon}
             <span>{children}</span>
-        </div>
+        </button>
     )
 }
 
