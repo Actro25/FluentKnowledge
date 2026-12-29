@@ -1,0 +1,163 @@
+.ui-text-group {
+    box-sizing: border-box;
+    display: flex;
+    width: 100%;
+    min-width: 0;
+}
+
+.text-group--wrap {
+    flex-wrap: wrap;
+}
+
+/* Напрямки */
+.text-group--dir-row {
+    flex-direction: row;
+}
+
+.text-group--dir-row-reverse {
+    flex-direction: row-reverse;
+}
+
+.text-group--dir-column {
+    flex-direction: column;
+}
+
+.text-group--dir-column-reverse {
+    flex-direction: column-reverse;
+}
+
+/* Поперечна вісь (align-items) залежно від напрямку */
+.text-group--dir-row.text-group--align-top-left,
+.text-group--dir-row-reverse.text-group--align-top-left,
+.text-group--dir-row.text-group--align-top-center,
+.text-group--dir-row-reverse.text-group--align-top-center,
+.text-group--dir-row.text-group--align-top-right,
+.text-group--dir-row-reverse.text-group--align-top-right {
+    align-items: flex-start;
+}
+
+.text-group--dir-row.text-group--align-center-left,
+.text-group--dir-row-reverse.text-group--align-center-left,
+.text-group--dir-row.text-group--align-center,
+.text-group--dir-row-reverse.text-group--align-center,
+.text-group--dir-row.text-group--align-center-right,
+.text-group--dir-row-reverse.text-group--align-center-right {
+    align-items: center;
+}
+
+.text-group--dir-row.text-group--align-bottom-left,
+.text-group--dir-row-reverse.text-group--align-bottom-left,
+.text-group--dir-row.text-group--align-bottom-center,
+.text-group--dir-row-reverse.text-group--align-bottom-center,
+.text-group--dir-row.text-group--align-bottom-right,
+.text-group--dir-row-reverse.text-group--align-bottom-right {
+    align-items: flex-end;
+}
+
+.text-group--dir-column.text-group--align-top-left,
+.text-group--dir-column-reverse.text-group--align-top-left,
+.text-group--dir-column.text-group--align-center-left,
+.text-group--dir-column-reverse.text-group--align-center-left,
+.text-group--dir-column.text-group--align-bottom-left,
+.text-group--dir-column-reverse.text-group--align-bottom-left {
+    align-items: flex-start;
+}
+
+.text-group--dir-column.text-group--align-top-center,
+.text-group--dir-column-reverse.text-group--align-top-center,
+.text-group--dir-column.text-group--align-center,
+.text-group--dir-column-reverse.text-group--align-center,
+.text-group--dir-column.text-group--align-bottom-center,
+.text-group--dir-column-reverse.text-group--align-bottom-center {
+    align-items: center;
+}
+
+.text-group--dir-column.text-group--align-top-right,
+.text-group--dir-column-reverse.text-group--align-top-right,
+.text-group--dir-column.text-group--align-center-right,
+.text-group--dir-column-reverse.text-group--align-center-right,
+.text-group--dir-column.text-group--align-bottom-right,
+.text-group--dir-column-reverse.text-group--align-bottom-right {
+    align-items: flex-end;
+}
+
+/* Базовий justify за align (спрацьовує, коли justify="auto") */
+.text-group--dir-row.text-group--align-top-left,
+.text-group--dir-row-reverse.text-group--align-top-left,
+.text-group--dir-row.text-group--align-center-left,
+.text-group--dir-row-reverse.text-group--align-center-left,
+.text-group--dir-row.text-group--align-bottom-left,
+.text-group--dir-row-reverse.text-group--align-bottom-left,
+.text-group--dir-column.text-group--align-top-left,
+.text-group--dir-column-reverse.text-group--align-top-left,
+.text-group--dir-column.text-group--align-top-center,
+.text-group--dir-column-reverse.text-group--align-top-center,
+.text-group--dir-column.text-group--align-top-right,
+.text-group--dir-column-reverse.text-group--align-top-right {
+    justify-content: flex-start;
+}
+
+.text-group--dir-row.text-group--align-top-center,
+.text-group--dir-row-reverse.text-group--align-top-center,
+.text-group--dir-row.text-group--align-center,
+.text-group--dir-row-reverse.text-group--align-center,
+.text-group--dir-row.text-group--align-bottom-center,
+.text-group--dir-row-reverse.text-group--align-bottom-center,
+.text-group--dir-column.text-group--align-center-left,
+.text-group--dir-column-reverse.text-group--align-center-left,
+.text-group--dir-column.text-group--align-center,
+.text-group--dir-column-reverse.text-group--align-center,
+.text-group--dir-column.text-group--align-center-right,
+.text-group--dir-column-reverse.text-group--align-center-right {
+    justify-content: center;
+}
+
+.text-group--dir-row.text-group--align-top-right,
+.text-group--dir-row-reverse.text-group--align-top-right,
+.text-group--dir-row.text-group--align-center-right,
+.text-group--dir-row-reverse.text-group--align-center-right,
+.text-group--dir-row.text-group--align-bottom-right,
+.text-group--dir-row-reverse.text-group--align-bottom-right,
+.text-group--dir-column.text-group--align-bottom-left,
+.text-group--dir-column-reverse.text-group--align-bottom-left,
+.text-group--dir-column.text-group--align-bottom-center,
+.text-group--dir-column-reverse.text-group--align-bottom-center,
+.text-group--dir-column.text-group--align-bottom-right,
+.text-group--dir-column-reverse.text-group--align-bottom-right {
+    justify-content: flex-end;
+}
+
+/* Явний justify завжди перебиває базовий justify з align */
+.ui-text-group.text-group--justify-start {
+    justify-content: flex-start;
+}
+
+.ui-text-group.text-group--justify-center {
+    justify-content: center;
+}
+
+.ui-text-group.text-group--justify-end {
+    justify-content: flex-end;
+}
+
+.ui-text-group.text-group--justify-between {
+    justify-content: space-between;
+}
+
+.ui-text-group.text-group--justify-around {
+    justify-content: space-around;
+}
+
+.ui-text-group.text-group--justify-evenly {
+    justify-content: space-evenly;
+}
+
+/* Розтягування дітей */
+.ui-text-group.text-group--stretch-children {
+    align-items: stretch;
+}
+
+.ui-text-group.text-group--stretch-children > * {
+    flex: 1 1 0;
+    min-width: 0;
+}

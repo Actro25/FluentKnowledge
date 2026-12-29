@@ -1,4 +1,4 @@
-import Text from "../../../shared/text/text";
+import Text from "../../text/text.tsx";
 import './content-type-button.css'
 
 function ContentTypeButton({ isActive, onClick, children }) {

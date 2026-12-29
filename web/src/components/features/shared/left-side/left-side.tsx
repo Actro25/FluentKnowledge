@@ -1,6 +1,11 @@
 import './lest-side.css'
+import {ReactNode} from "react";
 
-function LeftSideComponent(props) {
+type LeftSideComponentProps = {
+    children: ReactNode
+};
+
+function LeftSideComponent(props: LeftSideComponentProps) {
     let { children } = props;
     return (
         <>

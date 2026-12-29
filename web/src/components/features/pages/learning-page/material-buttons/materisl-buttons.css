@@ -1,0 +1,17 @@
+.material-buttons-scroll {
+    align-self: stretch;
+    width: 100%;
+    min-width: 0;
+    flex: 1;
+    min-height: 0;
+    padding-right: 14px;
+}
+
+.material-buttons {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    gap: 20px;
+}

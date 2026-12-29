@@ -26,6 +26,10 @@
     --not-active-button: var(--accent-div-background);
 
     --not-active-button-border: #504D54;
+
+    --transperent-div: color-mix(in srgb, #FFFFFF 10%, transparent);
+    --accent-additional-div-border: #F66554;
+    --selecterd-accent-additional-div-border: #B9BCFF;
 }
 
 .font-semibold {

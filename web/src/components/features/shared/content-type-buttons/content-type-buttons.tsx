@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { OverlayScrollbarsComponent } from "overlayscrollbars-react";
-import ContentTypeButton from "../content-type-button/content-type-button.tsx";
+import ContentTypeButton from "./content-type-button/content-type-button.tsx";
 
 import "./content-type-buttons.css";
 import "overlayscrollbars/overlayscrollbars.css";
@@ -30,7 +30,7 @@ function ContentTypeButtons() {
     return (
         <OverlayScrollbarsComponent
             className="materials-scroll"
-            defer
+            defer={true}
             options={{
                 overflow: {
                     x: "scroll",
