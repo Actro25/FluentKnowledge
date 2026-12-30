@@ -1,46 +1,151 @@
+.material-card {
+    --card-bg: var(--secondary-div-background);
+    --card-border: transparent;
+    --card-surface: var(--transperent-div);
+    --card-surface-border: var(--accent-additional-div-border);
+    --card-divider: rgba(255, 255, 255, 0.14);
+    --card-track-bg: rgba(24, 24, 30, 0.55);
+    --card-track-fill: rgba(226, 229, 255, 0.9);
+    --card-fg: var(--text-primary);
+
+    box-sizing: border-box;
+    width: 100%;
+    border-radius: 16px;
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-border);
+    overflow: hidden;
+    transition:
+            background-color 220ms ease,
+            border-color 220ms ease,
+            box-shadow 220ms ease;
+}
+
+.material-card:hover,
+.material-card.is-open {
+    --card-bg: #5b63d6;
+    --card-border: rgba(173, 182, 255, 0.45);
+    --card-surface: rgba(255, 255, 255, 0.12);
+    --card-surface-border: rgba(214, 219, 255, 0.35);
+    --card-divider: rgba(225, 229, 255, 0.25);
+    --card-fg: #f4f5ff;
+}
+
 .material-button {
     box-sizing: border-box;
     display: flex;
     flex-direction: row;
     width: 100%;
-    height: fit-content;
     align-items: center;
-    justify-content: center;
     gap: 12px;
-    background-color: var(--secondary-div-background);
-    border-radius: 16px;
-    padding: 14px 14px;
+    padding: 14px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    color: var(--card-fg);
 }
 
 .material-icon-wrapper {
     display: flex;
-    flex-direction: row;
     align-items: center;
     justify-content: center;
-    width: fit-content;
-    height: fit-content;
-    padding: 10px 10px;
-
-    background-color: var(--transperent-div);
-    border: 1px solid var(--accent-additional-div-border);
+    padding: 10px;
+    flex-shrink: 0;
     border-radius: 12px;
+    background-color: var(--card-surface);
+    border: 1px solid var(--card-surface-border);
+    transition: background-color 220ms ease, border-color 220ms ease;
+}
+
+.material-icon {
+    color: var(--accent-additional-div-border);
+    transition: color 220ms ease;
+}
+
+.material-card:hover .material-icon,
+.material-card.is-open .material-icon {
+    color: #eef0ff;
 }
 
 .material-content-wrapper {
     display: flex;
-    flex-direction: row;
     flex: 1;
     min-width: 0;
 }
 
-.material-quantity-wrapper{
+.material-quantity-wrapper {
     display: flex;
-    flex-direction: row;
     align-items: center;
     justify-content: center;
     padding: 6px 10px;
-    background: var(--transperent-div);
-    border: 1px solid var(--accent-additional-div-border);
+    flex-shrink: 0;
     border-radius: 999px;
-    color: var(--text-primary);
+    background-color: var(--card-surface);
+    border: 1px solid var(--card-surface-border);
+    color: var(--card-fg);
+    font-size: 13px;
+    font-weight: 600;
+    transition: background-color 220ms ease, border-color 220ms ease, color 220ms ease;
+}
+
+.material-chevron {
+    flex-shrink: 0;
+    color: var(--card-fg);
+    transition: transform 240ms ease, color 220ms ease;
+}
+
+.material-chevron.is-rotated {
+    transform: rotate(180deg);
+}
+
+.material-drawer {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.material-card.is-open .material-drawer {
+    grid-template-rows: 1fr;
+}
+
+.material-drawer-inner {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 0 14px;
+    opacity: 0;
+    transition: opacity 200ms ease, padding-bottom 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.material-card.is-open .material-drawer-inner {
+    padding-bottom: 14px;
+    opacity: 1;
+}
+
+.material-divider {
+    height: 1px;
+    width: 100%;
+    background-color: var(--card-divider);
+}
+
+.material-progress-block {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.material-progress-track {
+    width: 100%;
+    height: 6px;
+    border-radius: 999px;
+    background-color: var(--card-track-bg);
+    overflow: hidden;
+}
+
+.material-progress-fill {
+    height: 100%;
+    border-radius: 999px;
+    background-color: var(--card-track-fill);
+    transition: width 300ms ease;
 }

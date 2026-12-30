@@ -1,0 +1,43 @@
+.material-actions-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.material-action-btn:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.material-action-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--card-surface-border);
+    background-color: var(--card-surface);
+    color: var(--card-fg);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 180ms ease, transform 120ms ease;
+}
+
+.material-action-btn:active {
+    transform: scale(0.98);
+}
+
+.material-actions-grid > .material-action-btn.is-primary:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+}
+
+.material-action-btn.is-primary {
+    background-color: #efeff2;
+    border-color: #efeff2;
+    color: #25262d;
+}
+
+.material-action-btn.is-primary:hover {
+    background-color: #ffffff;
+}

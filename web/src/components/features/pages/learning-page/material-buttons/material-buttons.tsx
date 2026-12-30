@@ -1,6 +1,7 @@
 import './materisl-buttons.css'
 import {OverlayScrollbarsComponent} from "overlayscrollbars-react";
-import MaterialButton, {Material} from "./material-button/material-button"
+import MaterialButton from "./material-button/material-button"
+import {Material} from "../types/material.types.ts";
 
 type MaterialButtonsProps = {
     materials: Material[];
@@ -20,7 +21,7 @@ function MaterialButtons(props: MaterialButtonsProps) {
                 },
                 scrollbars: {
                     theme: "os-theme-light",
-                    autoHide: "leave",
+                    autoHide: "never",
                     autoHideDelay: 500,
                 },
             }}

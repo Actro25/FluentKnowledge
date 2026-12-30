@@ -6,8 +6,8 @@ import Input from "../../shared/input/input";
 
 import './learning-page.css'
 import TextGroup from "../../shared/text-group/text-group.tsx";
-import {Material, TypeOfMaterial} from "./material-buttons/material-button/material-button.tsx";
 import MaterialButtons from "./material-buttons/material-buttons.tsx";
+import {Material, TypeOfMaterial} from "./types/material.types.ts";
 
 function LearningPage() {
     let materials: Material[] = [
@@ -15,75 +15,37 @@ function LearningPage() {
             title: "Core 100",
             subTitle: "Basic vocabulary * 12 due",
             quantity: 12,
+            progress: 60,
             typeOfMaterial: TypeOfMaterial.Deck,
         },
         {
             title: "Core 200",
             subTitle: "Advanced vocabulary * 28 due",
             quantity: 12,
+            progress: 10,
             typeOfMaterial: TypeOfMaterial.Deck,
         },
         {
             title: "Simple Tenses",
             subTitle: "Basic lessons * 4 due",
             quantity: 4,
+            progress: 92,
             typeOfMaterial: TypeOfMaterial.Course,
         },
         {
             title: "Perfect Simple",
             subTitle: "Advanced lesson",
             quantity: 1,
+            progress: 3,
             typeOfMaterial: TypeOfMaterial.Lesson,
-        },
-        {
-            title: "Core 100",
-            subTitle: "Basic vocabulary * 12 due",
-            quantity: 12,
-            typeOfMaterial: TypeOfMaterial.Deck,
-        },
-        {
-            title: "Core 200",
-            subTitle: "Advanced vocabulary * 28 due",
-            quantity: 12,
-            typeOfMaterial: TypeOfMaterial.Deck,
         },
         {
             title: "Simple Tenses",
             subTitle: "Basic lessons * 4 due",
             quantity: 4,
+            progress: 92,
             typeOfMaterial: TypeOfMaterial.Course,
         },
-        {
-            title: "Perfect Simple",
-            subTitle: "Advanced lesson",
-            quantity: 1,
-            typeOfMaterial: TypeOfMaterial.Lesson,
-        },
-        {
-            title: "Core 100",
-            subTitle: "Basic vocabulary * 12 due",
-            quantity: 12,
-            typeOfMaterial: TypeOfMaterial.Deck,
-        },
-        {
-            title: "Core 200",
-            subTitle: "Advanced vocabulary * 28 due",
-            quantity: 12,
-            typeOfMaterial: TypeOfMaterial.Deck,
-        },
-        {
-            title: "Simple Tenses",
-            subTitle: "Basic lessons * 4 due",
-            quantity: 4,
-            typeOfMaterial: TypeOfMaterial.Course,
-        },
-        {
-            title: "Perfect Simple",
-            subTitle: "Advanced lesson",
-            quantity: 1,
-            typeOfMaterial: TypeOfMaterial.Lesson,
-        },
-
     ];
 
     return (
@@ -98,8 +60,8 @@ function LearningPage() {
                 </div>
 
                 <div className="learning-page-filters">
-                    <ContentTypeButtons/>
                     <Input placeholder="Search materials..."  />
+                    <ContentTypeButtons/>
                 </div>
 
                 <div className="learning-page-materials">

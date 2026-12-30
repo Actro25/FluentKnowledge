@@ -1,4 +1,4 @@
-import './lest-side.css'
+import './left-side.css'
 import {ReactNode} from "react";
 
 type LeftSideComponentProps = {
