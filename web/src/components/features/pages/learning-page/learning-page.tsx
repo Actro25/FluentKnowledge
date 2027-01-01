@@ -8,6 +8,7 @@ import './learning-page.css'
 import TextGroup from "../../shared/text-group/text-group.tsx";
 import MaterialButtons from "./material-buttons/material-buttons.tsx";
 import {Material, TypeOfMaterial} from "./types/material.types.ts";
+import ProgressBlock from "./progress-block/progress-block.tsx";
 
 function LearningPage() {
     let materials: Material[] = [
@@ -75,6 +76,8 @@ function LearningPage() {
                     </TextGroup>
                     <MaterialButtons materials={materials} />
                 </div>
+
+                <ProgressBlock/>
             </LeftSideComponent>
         </div>
     )

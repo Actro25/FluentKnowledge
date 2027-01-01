@@ -1,0 +1,141 @@
+.ui-flex-box {
+    box-sizing: border-box;
+    display: flex;
+    width: 100%;
+    min-width: 0;
+}
+
+.flex-box--wrap {
+    flex-wrap: wrap;
+}
+
+.flex-box--dir-row {
+    flex-direction: row;
+}
+
+.flex-box--dir-row-reverse {
+    flex-direction: row-reverse;
+}
+
+.flex-box--dir-column {
+    flex-direction: column;
+}
+
+.flex-box--dir-column-reverse {
+    flex-direction: column-reverse;
+}
+
+.flex-box--dir-row.flex-box--align-top-left,
+.flex-box--dir-row-reverse.flex-box--align-top-left,
+.flex-box--dir-row.flex-box--align-top-center,
+.flex-box--dir-row-reverse.flex-box--align-top-center,
+.flex-box--dir-row.flex-box--align-top-right,
+.flex-box--dir-row-reverse.flex-box--align-top-right {
+    align-items: flex-start;
+}
+
+.flex-box--dir-row.flex-box--align-center-left,
+.flex-box--dir-row-reverse.flex-box--align-center-left,
+.flex-box--dir-row.flex-box--align-center,
+.flex-box--dir-row-reverse.flex-box--align-center,
+.flex-box--dir-row.flex-box--align-center-right,
+.flex-box--dir-row-reverse.flex-box--align-center-right {
+    align-items: center;
+}
+
+.flex-box--dir-row.flex-box--align-bottom-left,
+.flex-box--dir-row-reverse.flex-box--align-bottom-left,
+.flex-box--dir-row.flex-box--align-bottom-center,
+.flex-box--dir-row-reverse.flex-box--align-bottom-center,
+.flex-box--dir-row.flex-box--align-bottom-right,
+.flex-box--dir-row-reverse.flex-box--align-bottom-right {
+    align-items: flex-end;
+}
+
+.flex-box--dir-column.flex-box--align-top-left,
+.flex-box--dir-column-reverse.flex-box--align-top-left,
+.flex-box--dir-column.flex-box--align-center-left,
+.flex-box--dir-column-reverse.flex-box--align-center-left,
+.flex-box--dir-column.flex-box--align-bottom-left,
+.flex-box--dir-column-reverse.flex-box--align-bottom-left {
+    align-items: flex-start;
+}
+
+.flex-box--dir-column.flex-box--align-top-center,
+.flex-box--dir-column-reverse.flex-box--align-top-center,
+.flex-box--dir-column.flex-box--align-center,
+.flex-box--dir-column-reverse.flex-box--align-center,
+.flex-box--dir-column.flex-box--align-bottom-center,
+.flex-box--dir-column-reverse.flex-box--align-bottom-center {
+    align-items: center;
+}
+
+.flex-box--dir-column.flex-box--align-top-right,
+.flex-box--dir-column-reverse.flex-box--align-top-right,
+.flex-box--dir-column.flex-box--align-center-right,
+.flex-box--dir-column-reverse.flex-box--align-center-right,
+.flex-box--dir-column.flex-box--align-bottom-right,
+.flex-box--dir-column-reverse.flex-box--align-bottom-right {
+    align-items: flex-end;
+}
+
+.flex-box--dir-row.flex-box--align-top-left,
+.flex-box--dir-row-reverse.flex-box--align-top-left,
+.flex-box--dir-row.flex-box--align-center-left,
+.flex-box--dir-row-reverse.flex-box--align-center-left,
+.flex-box--dir-row.flex-box--align-bottom-left,
+.flex-box--dir-row-reverse.flex-box--align-bottom-left,
+.flex-box--dir-column.flex-box--align-top-left,
+.flex-box--dir-column-reverse.flex-box--align-top-left,
+.flex-box--dir-column.flex-box--align-top-center,
+.flex-box--dir-column-reverse.flex-box--align-top-center,
+.flex-box--dir-column.flex-box--align-top-right,
+.flex-box--dir-column-reverse.flex-box--align-top-right {
+    justify-content: flex-start;
+}
+
+.flex-box--dir-row.flex-box--align-top-center,
+.flex-box--dir-row-reverse.flex-box--align-top-center,
+.flex-box--dir-row.flex-box--align-center,
+.flex-box--dir-row-reverse.flex-box--align-center,
+.flex-box--dir-row.flex-box--align-bottom-center,
+.flex-box--dir-row-reverse.flex-box--align-bottom-center,
+.flex-box--dir-column.flex-box--align-center-left,
+.flex-box--dir-column-reverse.flex-box--align-center-left,
+.flex-box--dir-column.flex-box--align-center,
+.flex-box--dir-column-reverse.flex-box--align-center,
+.flex-box--dir-column.flex-box--align-center-right,
+.flex-box--dir-column-reverse.flex-box--align-center-right {
+    justify-content: center;
+}
+
+.flex-box--dir-row.flex-box--align-top-right,
+.flex-box--dir-row-reverse.flex-box--align-top-right,
+.flex-box--dir-row.flex-box--align-center-right,
+.flex-box--dir-row-reverse.flex-box--align-center-right,
+.flex-box--dir-row.flex-box--align-bottom-right,
+.flex-box--dir-row-reverse.flex-box--align-bottom-right,
+.flex-box--dir-column.flex-box--align-bottom-left,
+.flex-box--dir-column-reverse.flex-box--align-bottom-left,
+.flex-box--dir-column.flex-box--align-bottom-center,
+.flex-box--dir-column-reverse.flex-box--align-bottom-center,
+.flex-box--dir-column.flex-box--align-bottom-right,
+.flex-box--dir-column-reverse.flex-box--align-bottom-right {
+    justify-content: flex-end;
+}
+
+.ui-flex-box.flex-box--justify-start { justify-content: flex-start; }
+.ui-flex-box.flex-box--justify-center { justify-content: center; }
+.ui-flex-box.flex-box--justify-end { justify-content: flex-end; }
+.ui-flex-box.flex-box--justify-between { justify-content: space-between; }
+.ui-flex-box.flex-box--justify-around { justify-content: space-around; }
+.ui-flex-box.flex-box--justify-evenly { justify-content: space-evenly; }
+
+.ui-flex-box.flex-box--stretch-children {
+    align-items: stretch;
+}
+
+.ui-flex-box.flex-box--stretch-children > * {
+    flex: 1 1 0;
+    min-width: 0;
+}

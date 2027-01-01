@@ -1,0 +1,8 @@
+.progress-block {
+    box-sizing: border-box;
+    background-color: var(--secondary-div-background);
+    width: 100%;
+    height: fit-content;
+    padding: 15px 15px;
+    border-radius: 17px;
+}
